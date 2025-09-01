@@ -174,6 +174,6 @@ NTFS vs FAT32 Labeling: NTFS allows for longer labeling of drives due to a more 
 
 ## Lab Reflection
 
-This Lab was an introduction to creating, using, partitioning, and detaching Virtual Hard Disks. Throughout this lab I had to make use of various resources to create my own documentation. I learned about using the diskpart command to remove a flag from my first hard disk, I researched terms such as NTFS, FAT32, MBR, and GPT to gain a greater understanding of partition formats and file systems.
+This Lab was an introduction to creating, using, partitioning, and detaching Virtual Hard Disks. Throughout this lab I had to make use of various resources to create my own documentation. I learned about using the diskpart command to remove a flag from my first hard disk, I researched terms such as NTFS, FAT32, MBR, and GPT to gain a greater understanding of partition formats and file systems. This lab also referenced my previous experience creating VHD in FOR-100 with Professor Letourneau. 
 
 (Done in CDF persistent VM)
