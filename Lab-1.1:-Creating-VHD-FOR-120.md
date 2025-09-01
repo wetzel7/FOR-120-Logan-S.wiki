@@ -1,9 +1,10 @@
+# Lab 1.1
 ## Lab Synopsis 
 The lab consists of four tasks. The objective of the lab is to create virtual hard disks to simulate real hard disks. Using VHDs is much easier than real hard disks for our labs, so we will be using the virtual hard disks as an evidence drive or storage device. - Provided Lab Documentation
 
 ***
 
-### TASK 1
+## TASK 1
 
 Create a VHD
 
@@ -37,7 +38,7 @@ Steps:
 
 ***
 
-### TASK 2
+## TASK 2
 
 Detach the VHD
 
@@ -51,7 +52,7 @@ Steps:
 
 ***
 
-### TASK 3
+## TASK 3
 
 Create an additional VHD with new specifications
 * 200 MB in size
@@ -75,10 +76,9 @@ Create an additional VHD with new specifications
 
 <img width="498" height="390" alt="{83299726-4F0E-47D7-8CD7-CDE8CC77961E}" src="https://github.com/user-attachments/assets/c564f3d6-231f-4bbc-8c0f-e60c960f703a" />
 
-
 ***
 
-### TASK 4
+## TASK 4
 
 Attach the original VHD, then detach all VHDs
 
@@ -94,8 +94,8 @@ Attach the original VHD, then detach all VHDs
 
 3. Detach all disks
 
+***
 
-3. Detaching all
 Tech terms:
 
 VHD (Virtual Hard Drive):
