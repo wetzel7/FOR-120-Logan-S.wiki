@@ -1,6 +1,9 @@
+## Lab Synopsis 
 The lab consists of four tasks. The objective of the lab is to create virtual hard disks to simulate real hard disks. Using VHDs is much easier than real hard disks for our labs, so we will be using the virtual hard disks as an evidence drive or storage device. - Provided Lab Documentation
 
-TASK 1
+***
+
+### TASK 1
 
 Create a VHD
 
@@ -32,7 +35,9 @@ Steps:
 
 8. Add files to your VHD, it can be anything. I chose a song off of the Royalty mixtape from Childish Gambino from internet archive and a photo of a Ninja H2 Motorcycle
 
-TASK 2
+***
+
+### TASK 2
 
 Detach the VHD
 
@@ -44,9 +49,53 @@ Steps:
 
 2. Detach
 
-TASK 3
+***
+
+### TASK 3
+
+Create an additional VHD with new specifications
+* 200 MB in size
+* YourLastName_Evidence2
+* Split into two Volumes
+* First: NTFS 100 MB, YourLastName_Volume1
+* Second: FAT32, YourLastName_Volume2
+* Add files to each
+
+1. Savage_Evidence2:
+
+<img width="376" height="465" alt="{DB1E587F-71B5-4295-922A-B07D54AC6BD6}" src="https://github.com/user-attachments/assets/e161b99b-f339-4da5-b4c1-9306e72866ee" />
 
 
+2. Savage_Volume1:
+
+<img width="495" height="389" alt="{7C19A413-9498-42F9-8528-954D09B90D90}" src="https://github.com/user-attachments/assets/33f95110-89fc-42d6-8f18-2c83ff5b190b" />
+
+
+3. Savage_Volume2:
+
+<img width="498" height="390" alt="{83299726-4F0E-47D7-8CD7-CDE8CC77961E}" src="https://github.com/user-attachments/assets/c564f3d6-231f-4bbc-8c0f-e60c960f703a" />
+
+
+***
+
+### TASK 4
+
+Attach the original VHD, then detach all VHDs
+
+1. Attaching original
+
+<img width="378" height="186" alt="{C25A742F-90F2-4181-87E4-A432C8DC647C}" src="https://github.com/user-attachments/assets/a20e7671-7d0d-4f81-a035-11e82eda0ea9" />
+
+2. How many disks are in the system?
+
+<img width="564" height="416" alt="{1654844D-E1AA-43DE-B154-2BA8A5DF2CB1}" src="https://github.com/user-attachments/assets/637a36c9-2b2b-49e3-bc06-6b4ecc3d093c" />
+
+> 4, the two we created with the combined three volumes, as well as the C: drive for my operating system, and an unallocated space
+
+3. Detach all disks
+
+
+3. Detaching all
 Tech terms:
 
 VHD (Virtual Hard Drive):
@@ -59,8 +108,12 @@ NTFS (New Technology File System):
 
 FAT32: 
 
+
+
 Troubleshooting Steps:
 
 Accidentally marked the partition as active, I used the diskpart command to navigate to remove the flag from the partition using the command diskpart list disk. Select disk (x), list partitions, Select partition (x), then type inactive to remove the flag
+
+NTFS vs FAT32 Labeling: 
 
 (Done in CDF persistent VM)
