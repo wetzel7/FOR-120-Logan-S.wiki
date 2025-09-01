@@ -95,24 +95,81 @@ Attach the original VHD, then detach all VHDs
 
 ***
 
-Tech terms:
+## Tech terms:
 
-VHD (Virtual Hard Drive):
+VHD (Virtual Hard Drive): A virtual hard disk is a file format that simulates a physical hard disk drive, serving as a container for operating systems, applications, and data. [NordVPN](https://nordvpn.com/cybersecurity/glossary/virtual-hard-disk/?srsltid=AfmBOopQIkcisVWD7DDItl-ntlk-3lMu1dUEr8rG5x0z9-MSUQwav8aa)
 
-MBR (Master Boot Record):
+MBR (Master Boot Record): A partitioning scheme for storage medium of computer systems typically alike to an HDD or SSD, containing information about how to load an OS and locate partitions of the storage medium [GeeksForGeeks](https://www.geeksforgeeks.org/operating-systems/mbr-vs-gpt-partition-in-os/)
 
-GPT (GUID Partition Table:
+GPT (GUID Partition Table): A modern partitioning scheme that offers more versatile functionality compated to MBR, as it uses 64-bit logical block addressing and 128 bits per unit for partitions that allows it to deal with capacity beyond 2 TB of data. [GeeksForGeeks](https://www.geeksforgeeks.org/operating-systems/mbr-vs-gpt-partition-in-os/)
+> <table class="GFGEditorTheme__table"><colgroup><col><col><col></colgroup><thead><tr><th class="GFGEditorTheme__tableCell GFGEditorTheme__tableCellHeader" style="width: 233.333px"><p dir="ltr" style="text-align: center"><span>Parameter</span></p>
 
-NTFS (New Technology File System):
+> </th><th class="GFGEditorTheme__tableCell GFGEditorTheme__tableCellHeader" style="width: 233.333px"><p dir="ltr" style="text-align: center"><span>MBR</span></p>
 
-FAT32: 
+> </th><th class="GFGEditorTheme__tableCell GFGEditorTheme__tableCellHeader" style="width: 233.333px"><p dir="ltr" style="text-align: center"><span>GPT</span></p>
 
+> </th></tr></thead><tbody><tr><td class="GFGEditorTheme__tableCell" style="width: 233.333px"><p dir="ltr" style="text-align: center"><b><strong>Definition</strong></b></p>
 
+> </td><td class="GFGEditorTheme__tableCell" style="width: 233.333px"><p dir="ltr" style="text-align: justify"><span>MBR is an older partitioning scheme that divides the disk in two types of partitions - primary and extended</span></p>
 
-Troubleshooting Steps:
+> </td><td class="GFGEditorTheme__tableCell" style="width: 233.333px"><p dir="ltr" style="text-align: justify"><span>GPT is a modern partitioning scheme that theoretically doesn't have any limitations on number of partitions but is limited only by the OS.</span></p>
+
+> </td></tr><tr><td class="GFGEditorTheme__tableCell" style="width: 233.333px"><p dir="ltr" style="text-align: center"><b><strong>Boot Loader used</strong></b></p>
+
+> </td><td class="GFGEditorTheme__tableCell" style="width: 233.333px"><p dir="ltr" style="text-align: justify"><span>Master Boot Program stored at first sector of the disk</span></p>
+
+> </td><td class="GFGEditorTheme__tableCell" style="width: 233.333px"><p dir="ltr" style="text-align: justify"><span>A special partition called - EFI, especially allocated for loading the OS.</span></p>
+
+> </td></tr><tr><td class="GFGEditorTheme__tableCell" style="width: 233.333px"><p dir="ltr" style="text-align: center"><b><strong>Addressing Scheme</strong></b></p>
+
+> </td><td class="GFGEditorTheme__tableCell" style="width: 233.333px"><p dir="ltr" style="text-align: justify"><span>It uses 32-bit addressing scheme limiting the storage capacity to at most 2TB</span></p>
+
+> </td><td class="GFGEditorTheme__tableCell" style="width: 233.333px"><p dir="ltr" style="text-align: justify"><span>It uses 64-bit addressing capable of dealing with 9.4 zeta bytes of storage capacity</span></p>
+
+> </td></tr><tr><td class="GFGEditorTheme__tableCell" style="width: 233.333px"><p dir="ltr" style="text-align: center"><b><strong>Compatibility</strong></b></p>
+
+> </td><td class="GFGEditorTheme__tableCell" style="width: 233.333px"><p dir="ltr" style="text-align: justify"><span>It is commonly used with Legacy BIOS based sytems</span></p>
+
+> </td><td class="GFGEditorTheme__tableCell" style="width: 233.333px"><p dir="ltr" style="text-align: justify"><span>It is commonly used with modern UEFI based systems</span></p>
+
+> </td></tr><tr><td class="GFGEditorTheme__tableCell" style="width: 233.333px"><p dir="ltr" style="text-align: center"><b><strong>Partition Limitation</strong></b></p>
+
+> </td><td class="GFGEditorTheme__tableCell" style="width: 233.333px"><p dir="ltr" style="text-align: justify"><span>It supports a maximum of 4 primary partitions</span></p>
+
+> </td><td class="GFGEditorTheme__tableCell" style="width: 233.333px"><p dir="ltr" style="text-align: justify"><span>Upto 128 partitions </span></p>
+
+> </td></tr><tr><td class="GFGEditorTheme__tableCell" style="width: 233.333px"><p dir="ltr" style="text-align: center"><b><strong>Data Integrity</strong></b></p>
+
+> </td><td class="GFGEditorTheme__tableCell" style="width: 233.333px"><p dir="ltr" style="text-align: justify"><span>It doesn't support error detection mechanism and is less secure</span></p>
+
+> </td><td class="GFGEditorTheme__tableCell" style="width: 233.333px"><p dir="ltr" style="text-align: justify"><span>It supports CRC-32 error detection mechanism</span></p>
+
+> </td></tr><tr><td class="GFGEditorTheme__tableCell" style="width: 233.333px"><p dir="ltr" style="text-align: center"><b><strong>Data Recovery</strong></b></p>
+
+> </td><td class="GFGEditorTheme__tableCell" style="width: 233.333px"><p dir="ltr" style="text-align: justify"><span>No built-in mechanism for data recovery in this scheme</span></p>
+
+> </td><td class="GFGEditorTheme__tableCell" style="width: 233.333px"><p dir="ltr" style="text-align: justify"><span>GPT stores the identical copy at the end of the disk of the partition table which is allocated in the beginning of the disk. It can be used incase of data corruption for recovery.</span></p>
+
+> </td></tr></tbody></table>
+> Table Via GeeksForGeeks
+
+NTFS (New Technology File System): NTFS was first introduced in 1993 and is used in newer versions of Windows. It has characteristics such as Data recovery, multi-streaming, fault tolerance, security, extended file size, and file systems. exFAT is used where NTFS is not feasible due to data structure overhead and a greater file size limit that the standard FAT32 file system is needed [GeeksForGeeks](https://www.geeksforgeeks.org/operating-systems/difference-between-fat32-and-ntfs/)
+
+FAT32 (File Allocation Table): FAT32 is an extension of previous file systems (FAT12, FAT16). Upgraded from FAT16, FAT32 was designed to overcome the limitations FAT16 had to add support for larger media, and was developed in the 1970s [GeeksForGeeks](https://www.geeksforgeeks.org/operating-systems/difference-between-fat32-and-ntfs/)
+
+> <table><thead><tr><th style="text-align: justify"><p dir="ltr" style="text-align: justify"><span>Characteristics</span></p>
+
+> </th><th style="text-align: justify"><p dir="ltr" style="text-align: justify"><span>FAT32</span></p>
+
+> </th><th style="text-align: justify"><p dir="ltr" style="text-align: justify"><span>NTFS</span></p>
+
+> </th></tr></thead><tbody><tr><td style="text-align: justify"><b><strong>Structure</strong></b></td><td style="text-align: justify"><span>Simple</span></td><td style="text-align: justify"><span>Complex</span></td></tr><tr><td style="text-align: justify"><b><strong>Maximum number of characters supported in a file name</strong></b></td><td style="text-align: justify"><span>83</span></td><td style="text-align: justify"><span>255</span></td></tr><tr><td style="text-align: justify"><b><strong>Maximum file size</strong></b></td><td style="text-align: justify"><span>4GB</span></td><td style="text-align: justify"><span>16TB</span></td></tr><tr><td style="text-align: justify"><b><strong>Encryption</strong></b></td><td style="text-align: justify"><span>Not encrypted</span></td><td style="text-align: justify"><span>Encrypted with Encrypting File System (EFS)</span></td></tr><tr><td style="text-align: justify"><b><strong>Security</strong></b></td><td style="text-align: justify"><span>Network Type Only</span></td><td style="text-align: justify"><span>Both local and network type</span></td></tr><tr><td style="text-align: justify"><b><strong>Fault tolerance</strong></b></td><td style="text-align: justify"><span>No provision for Fault Tolerance</span></td><td style="text-align: justify"><span>Automatic troubleshoot is present</span></td></tr><tr><td style="text-align: justify"><b><strong>Compatibility with Operating Systems</strong></b></td><td style="text-align: justify"><span>Windows 95/98/2000/2003/XP</span></td><td style="text-align: justify"><span>Windows NT/2K/XP/Vista/7/8/10, macOS X, Linux</span></td></tr><tr><td style="text-align: justify"><b><strong>Compression</strong></b></td><td style="text-align: justify"><span>Compression is not allowed</span></td><td style="text-align: justify"><span>Supports file compression</span></td></tr><tr><td style="text-align: justify"><b><strong>Accessing speed</strong></b></td><td style="text-align: justify"><span>Low</span></td><td style="text-align: justify"><span>Relatively higher than other File Systems</span></td></tr><tr><td style="text-align: justify"><b><strong>User-level disk space</strong></b></td><td style="text-align: justify"><span>Not present</span></td><td style="text-align: justify"><span>Present</span></td></tr><tr><td style="text-align: justify"><b><strong>Conversion</strong></b></td><td style="text-align: justify"><span>Allowed</span></td><td style="text-align: justify"><span>Not allowed</span></td></tr></tbody></table>
+> Table Via GeeksForGeeks
+
+## Troubleshooting Steps:
 
 Accidentally marked the partition as active, I used the diskpart command to navigate to remove the flag from the partition using the command diskpart list disk. Select disk (x), list partitions, Select partition (x), then type inactive to remove the flag
 
-NTFS vs FAT32 Labeling: 
+NTFS vs FAT32 Labeling: NTFS allows for longer labeling of drives due to a more modern system design. The labeling for that was no problem, but when labeling the FAT32 volume there was an 11 character limit, an inheritance from the earlier FAT12 and 16 file systems, whereas NTFS comes with a 32 character label limit.
 
 (Done in CDF persistent VM)
