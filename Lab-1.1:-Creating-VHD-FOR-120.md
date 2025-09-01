@@ -172,4 +172,8 @@ Accidentally marked the partition as active, I used the diskpart command to navi
 
 NTFS vs FAT32 Labeling: NTFS allows for longer labeling of drives due to a more modern system design. The labeling for that was no problem, but when labeling the FAT32 volume there was an 11 character limit, an inheritance from the earlier FAT12 and 16 file systems, whereas NTFS comes with a 32 character label limit.
 
+## Lab Reflection
+
+This Lab was an introduction to creating, using, partitioning, and detaching Virtual Hard Disks. Throughout this lab I had to make use of various resources to create my own documentation. I learned about using the diskpart command to remove a flag from my first hard disk, I researched terms such as NTFS, FAT32, MBR, and GPT to gain a greater understanding of partition formats and file systems.
+
 (Done in CDF persistent VM)
