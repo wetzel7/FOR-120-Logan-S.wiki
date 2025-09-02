@@ -99,5 +99,27 @@ sectors can fail
 
 <img width="609" height="376" alt="{1F4B8EE7-07A3-447A-935D-890C93E31496}" src="https://github.com/user-attachments/assets/b7a717d9-5232-43bd-8c0c-6c50b36fdf73" />
 
-File fragmentation of HDD
+File fragmentation of HDD - Because hard disks are mechanical devices, they’re sensitive to shock, dropping, dust, moisture, and other environmental factors. Typical hard disk failures involve scratched platter surfaces, stuck or damaged heads, motor failure, and failed electronic circuitry.
+
+SSDs 
+
+Advantages over HDDs
+
+Constant seek time, no issue with file fragmentation, no moving parts (i.e. not prone to mechanical failure, fast start up time, no motor noise), lighter in weight, low power
+
+Disadvantages
+Overwriting process is complicated/expensive (?)(Elaborate later)(Doesn't delete data just overwrites - read-erase-modify-write cycle) Cells have a limited life/cycles (wear leveling(?)) Data recovery issues, Data carving issues, Power faults can cause data loss or a bricked device
+
+<img width="1050" height="670" alt="{E2D3B546-5260-4F09-8B00-C47B19038D6E}" src="https://github.com/user-attachments/assets/be7b4a5c-d2eb-4207-ad62-d62c02a37d59" />
+
+<img width="967" height="672" alt="{00C4F3DA-5B64-499C-ABF7-A2955B8B1278}" src="https://github.com/user-attachments/assets/23148d14-7353-4d07-9adc-555f991a9dee" />
+
+Erasing and Write Amplification:
+
+Write is fast, but rewrite and overwrite involves additional erasing step. Entire blocks (not pages or sections) must be erased. When erasing data on an SSD, you must erase an entire block.
+
+How to erase data on an SSD:
+
+<img width="1063" height="618" alt="{51B3ECE0-A8C2-4126-BE63-B840BF9D2123}" src="https://github.com/user-attachments/assets/6bc3b461-dd1b-4cfe-99ac-d90c25916e74" />
+
 
