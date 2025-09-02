@@ -100,3 +100,4 @@ sectors can fail
 <img width="609" height="376" alt="{1F4B8EE7-07A3-447A-935D-890C93E31496}" src="https://github.com/user-attachments/assets/b7a717d9-5232-43bd-8c0c-6c50b36fdf73" />
 
 File fragmentation of HDD
+
