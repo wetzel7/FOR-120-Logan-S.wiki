@@ -1,4 +1,4 @@
-## Lab Synopsis
+# Lab Synopsis
 The lab consists of four tasks. The objective of this lab is to learn how to acquire a digital forensic image of a disk drive. The lab tasks focus on creating forensic images of different types, including dd and E01 formats. - Provided Lab Documentation
 
 ***
