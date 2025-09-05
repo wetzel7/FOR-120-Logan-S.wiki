@@ -41,6 +41,8 @@ Steps:
 
 2. Deliverable 3, Expand both images with dropdown menus, speak on the difference between them
 
+* The Difference in the two images is not small. The Physical Drive NTFS has an orphan file which the FAT32 does not, NTFS displays my files when fully tree'd out and the FAT32 does not, the only thing seen in the Logical image is unallocated space and the FAT32 Partition which contains the root file that has the recycle bin, system volume information, and some deleted but unwritten files. The Physical image that contains the NTFS partition has a bit more going on, telling us that it is a basic data partition sized 98 MB that has all the files we saw under the FAT32 and more under the umbrella of the basic data partition. It contains the partition Savage_Evidence1 that is formatted with NTFS. It has an orphan file, the root, and displays the files i put into the VHD during lab 1.1
+
 3. Deliverable 4, What does the physical image allow you to see that you cannot see in the logical image?
 
 4. Deliverable 5, What is the difference between unpartitioned space and unallocated (free) space?
@@ -51,5 +53,17 @@ Steps:
 
 Reflect on what you learned in this lab
 
+***
 
+## Tech terms
+
+Orphaned Files - The [orphan] section under the volume in FTK Imager is a folder that FTK Imager will group files and folders into when it doesn't know where to put them (E.X. When a record is missing and not parsed)
+
+Red X on File FTK Imager -  a file marked with a red "X" indicates a file that was deleted from the original source but has not yet been overwritten by new data.
+
+Unallocated - a portion of storage media that has not been allocated any files or documents, and while it appears empty could contain information available to forensic researchers using tools to find it.
+
+Unpartitioned - raw space that has not been formatted for use 
+
+The difference between them is that unpartitioned technically is not useable space whereas unallocated is “free” space that has not been used yet
 compression 0
