@@ -92,7 +92,7 @@ This file and one folder with two files in it, secret containing baby and passwo
 
 ## TASK 4
 
-Reflect on what you learned in this lab:
+Reflect on what you learned in this lab: This lab I learned to mount and launch a VM from an E01 image in arsenal image mounter, navigate menus to find specific settings, and see hidden files. I learned about jumplists and how they're used for a user's convenience and can also come in hand in forensic analysis. I learned about using file explorer to see and search for files, using search terms such as attributes:H and looking for specific file types, and that it is illegal to own a raccoon in Massachusetts 
 
 
 
