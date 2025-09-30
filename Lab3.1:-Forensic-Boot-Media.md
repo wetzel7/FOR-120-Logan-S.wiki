@@ -82,3 +82,8 @@ Modifying Startup Menu
 Reflection - Talk about what you have learned in this lab
 
 This lab refreshed my knowledge of bootable OSs, Custom environments/OSs, and image creation. We used USBs to store evidence and bootables to use WinFE to create a basic disk image of the Evidence drive we were provided with. This lab used Rufus for the creation of the drive as well, another software I gained more experience with, as well as the accompanied Mini setup of WinFE, and mounting storage devices.
+
+Does the hash of the image match the hash of the evidence disk?
+
+No - We are unsure of why they are different but provided by the instructor image files and compress in ways that can alter the hash and that is our best guess as to why. Our image was read only so overwriting is not one of our prime suspects for the mismatch. There is also a Bad sector (60450816) that could have contributed to the hashing algorithm spitting out another altered hash
+
