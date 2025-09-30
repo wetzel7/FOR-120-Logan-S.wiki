@@ -29,7 +29,7 @@ Creating an evidence drive
 
 (Skip to here if evidence disk is created)
 
-### Task 2 
+### TASK 2 
 
 Create a bootable USB drive using Rufus
 
@@ -46,3 +46,31 @@ Create a bootable USB drive using Rufus
 6. Change the Volume Label to "WinFE FA25"
 
 7. With everything configured, press the “START” button and let Rufus create the bootable drive. Note: you may need to change the drive letter for it to appear correctly in File Explorer. You can do this using Disk Management.
+
+### TASK 3
+
+Modifying Startup Menu
+
+1. Restart host machine to locate the BIOS boot menu, selecting the Rufus'd USB to boot from 
+
+2. Save Changes and exit to run the Bootable
+
+### TASK 4 
+
+1. Select the 64-Bit version of the Windows Forensics Environment
+
+2. Language as English - US and accept the warning that pops up
+
+3. Make sure all disks are presented and set to Read-Only
+
+4. Mount Disk 1 (around 2tb, main storage for the workstation) and allow read/write. This mounts the D; drive to store the image.
+
+5. Navigate the top dropdown menus to Disk Tools > Basic Disk Imager
+
+6. Accept the next warning and enter case information, making sure that image location is set to the storage volume from the mounted Disk 1
+
+7. Select the source disk (Evidence USB, Datatraveler USB) and press start
+
+8. Once the imaging process has finished, shutdown the boot media (File > Shutdown).
+
+9. Restart into regular OS to access FTK Imager, adding the new created image as evidence
