@@ -74,3 +74,10 @@ Modifying Startup Menu
 8. Once the imaging process has finished, shutdown the boot media (File > Shutdown).
 
 9. Restart into regular OS to access FTK Imager, adding the new created image as evidence
+
+10. Verify Hashes of the image 
+
+### TASK 5
+
+Reflection - Talk about what you have learned in this lab
+
